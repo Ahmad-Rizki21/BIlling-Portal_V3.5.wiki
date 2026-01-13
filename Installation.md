@@ -33,3 +33,19 @@ alembic upgrade head
 
 # Jalankan Server
 uvicorn app.main:app --reload
+
+
+cd frontend
+
+# Install dependencies
+npm install
+
+# Jalankan Development Server
+npm run dev
+
+
+Akses aplikasi di:
+
+Frontend: http://localhost:5173/
+Backend API: http://localhost:8000/
+Docs: http://localhost:8000/docs
