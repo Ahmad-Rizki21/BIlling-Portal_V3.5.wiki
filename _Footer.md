@@ -2,7 +2,7 @@
 ### Butuh Bantuan?
 - 🐛 **Temukan Bug?** [Laporkan Issue](https://github.com/Ahmad-Rizki21/BIlling-Portal_V3.5/issues)
 - 💡 **Punya Ide Fitur?** [Request Feature](https://github.com/Ahmad-Rizki21/BIlling-Portal_V3.5/issues/new)
-- 📧 **Kontak Developer:** support@jelantik.net
+- 📧 **Kontak Developer:** ahmad@ajnusa.com - ahmad2005rizki@gmail.com
 
 ---
 <p align="center">
